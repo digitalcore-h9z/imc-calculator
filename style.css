@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #879900 0%, #00ffaa 100%);
+  min-height: 100vh;
+  margin: 0;
+}
+
+.card-imc-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.card-imc {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  background-color: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 0 8px black;
+  padding: 32px;
+  height: 500px;
+  width: 330px;
+  border-radius: 20px;
+}
+
+.form-container {
+  flex-direction: column;
+  margin-top: 3rem;
+}
+
+.form-container input,
+.form-container label {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card-imc h2 {
+  text-align: center;
+}
+
+.card-imc h2,
+label {
+  color: #fff;
+}
+
+.calculate,
+.reset {
+  display: inline-block;
+  margin: 10px;
+}
+
+.form-container input {
+  background-color: rgba(0, 0, 0, 0.45);
+  border: none;
+  outline: none;
+  padding: 12px;
+  border-radius: 5px;
+  color: #fff;
+  width: 100%;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calculate button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  background-color: #879900;
+  color: #fff;
+  font-weight: 500;
+  font-size: 11pt;
+  cursor: pointer;
+  transition: all ease 0.2s;
+}
+
+.calculate button:hover {
+  background-color: #879900eb;
+}
+
+.reset button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  background-color: #28a32c;
+  color: #fff;
+  font-weight: 500;
+  font-size: 11pt;
+  cursor: pointer;
+  transition: all ease 0.2s;
+}
+
+.reset button:hover {
+  background-color: #28a32ce1;
+}
+
+.result-container {
+  margin-top: 1rem;
+  background-color: rgba(0, 0, 0, 0.45);
+  border-left: 3px solid #879900;
+  padding: 12px;
+  height: 100px;
+  border-radius: 5px;
+  color: #fff;
+  width: 100%;
+}
+
+.line {
+  transform: translate(0, 15px);
+  border: 1px solid #879900;
+}
+
+.category-p {
+  margin-top: 2rem;
+}
+
+.form-container input::placeholder {
+  color: #fff;
+}
